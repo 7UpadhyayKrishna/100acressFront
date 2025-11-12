@@ -1,0 +1,8 @@
+tree 9d0b04e089eb700982fab28e57d844afbb4fb69c
+parent 6b773ac5528cb6f4f08c78420272882605fb3efb
+author amantiwari2357 <amankumartiwari5255@gmail.com> 1761223240 +0530
+committer amantiwari2357 <amankumartiwari5255@gmail.com> 1761223240 +0530
+
+'ve centered the gradient line by adding the mx-auto class to the div. The line is now perfectly centered below the "Users Management" heading. The change is minimal but effective - just added mx-auto to the existing class list. The line will now be horizontally centered within its parent container.
+
+Feedback submitte
